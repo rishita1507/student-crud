@@ -116,14 +116,13 @@ function onEdit(ele){
     contactControl.value =Edit_Obj.contact;
     bloodgroupControl.value =Edit_Obj.bloodGroup;
     
-    stdform.setAttribute('edit-id',Edit_ID);
-    
+    stdform.setAttribute('edit-id',Edit_ID); 
     submitbtn.classList.add('d-none')
     updatebtn.classList.remove('d-none')
     
 }
 
-
+// update
 function onstdUpdate(){
     let update_ID =stdform.getAttribute('edit-id');
     let update_Obj ={
@@ -155,8 +154,8 @@ function onRemove(ele){
         let removeIndex=stdsArr.findIndex(t=> t.stdId == REMOVE_ID)
         stdsArr.splice(removeIndex,1)
         
-        let li=document.getElementById(REMOVE_ID)
-        li.remove()
+        // let li=document.getElementById(REMOVE_ID)
+        // li.remove()
         createtable(stdsArr);
         
     }
